@@ -1,1 +1,18 @@
-Table of Contents 
+## Table of Contents
+
+### 1. HW2 LLM Exhibits
+[View HW2 LLM Exhibits](HW2-LLM-Exhibits)
+
+Includes:
+- Audit table
+- One-page exhibit summaries
+- Full final exhibits
+
+### 2. Project 2 Design, Architecture, and Features
+[View Project 2 Design](Project-2-Design-Architecture-and-Features)
+
+Includes:
+- Technical implementation plan
+- Architecture block diagram
+- Design decisions
+- Rejected alternatives
