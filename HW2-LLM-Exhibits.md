@@ -16,6 +16,8 @@
 
 ## One Page Summaries 
 ### Exhibit E-A
+[Exhibit%20E-A%20One-Page%20Summary.pdf](https://github.com/user-attachments/files/33849181/Exhibit.20E-A.20One-Page.20Summary.pdf)
+
 ### Exhibit G-A
 [Exhibit_G-A_Mystery_City_UX_Audit_Summary.pdf](https://github.com/user-attachments/files/33849060/Exhibit_G-A_Mystery_City_UX_Audit_Summary.pdf)
 
@@ -23,6 +25,9 @@
 [Exhibit_G-B.pdf](https://github.com/user-attachments/files/33849061/Exhibit_G-B.pdf)
 
 ### Exhibit E-B
+[Exhibit%20E-B%20One-Page%20Summary.pdf](https://github.com/user-attachments/files/33849344/Exhibit.20E-B.20One-Page.20Summary.pdf)
+
+
 ### Exhibit G-C
 [Exhibit_G-C.pdf](https://github.com/user-attachments/files/33849062/Exhibit_G-C.pdf)
 
