@@ -25,8 +25,7 @@
 [Exhibit_G-B.pdf](https://github.com/user-attachments/files/33849061/Exhibit_G-B.pdf)
 
 ### Exhibit E-B
-[Exhibit%20E-B%20One-Page%20Summary.pdf](https://github.com/user-attachments/files/33849344/Exhibit.20E-B.20One-Page.20Summary.pdf)
-
+[Exhibit%20E-B%20One-Page%20Summary%20Revised.pdf](https://github.com/user-attachments/files/33849605/Exhibit.20E-B.20One-Page.20Summary.20Revised.pdf)
 
 ### Exhibit G-C
 [Exhibit_G-C.pdf](https://github.com/user-attachments/files/33849062/Exhibit_G-C.pdf)
@@ -36,6 +35,7 @@
 ## Full Final Exhibits
 ### Exhibit E-A
 [Exhibit%20E-A%20Final%20Doc.pdf](https://github.com/user-attachments/files/33848895/Exhibit.20E-A.20Final.20Doc.pdf)
+
 ### Exhibit G-A
 [Exhibit_G-A_Mystery_City_UX_Audit_Summary.pdf](https://github.com/user-attachments/files/33849074/Exhibit_G-A_Mystery_City_UX_Audit_Summary.pdf)
 
@@ -43,7 +43,8 @@
 [Exhibit_G-B.pdf](https://github.com/user-attachments/files/33849078/Exhibit_G-B.pdf)
 
 ### Exhibit E-B
-[Exhibit%20E-B.pdf](https://github.com/user-attachments/files/33848903/Exhibit.20E-B.pdf)
+[Exhibit%20E-B-2.pdf](https://github.com/user-attachments/files/33849569/Exhibit.20E-B-2.pdf)
+
 ### Exhibit G-C
 [Exhibit_G-C.pdf](https://github.com/user-attachments/files/33849082/Exhibit_G-C.pdf)
 
