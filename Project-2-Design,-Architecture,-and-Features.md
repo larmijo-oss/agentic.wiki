@@ -1,3 +1,0 @@
-## Technical Plan 
-
-## Alternatives 
