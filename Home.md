@@ -16,3 +16,6 @@ Includes:
 - Architecture block diagram
 - Design decisions
 - Rejected alternatives
+
+### 3. Extras
+[View Extras](Extras)
