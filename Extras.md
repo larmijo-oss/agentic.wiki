@@ -7,7 +7,7 @@
 
 Honor Code Pledge:
     
- "I [ HAVE / HAVE NOT ] received aid from an LLM or automated coding 
+ "I [ HAVE ] received aid from an LLM or automated coding 
  assistant on this submitted work. If I received aid, the specific 
  tool used was (specify model and version): [_Chat GPT version 5.6__].
  Regardless of assistance, I fully understand and can defend all code
