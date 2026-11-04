@@ -19,3 +19,6 @@ Includes:
 
 ### 3. Extras
 [View Extras](Extras)
+
+### 4. Project 2 LLM Exhibit
+[View Project 2 LLM Exhibits](Project-2-LLM-Exhibits)
