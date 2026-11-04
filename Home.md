@@ -22,3 +22,6 @@ Includes:
 
 ### 4. Project 2 LLM Exhibit
 [View Project 2 LLM Exhibits](Project-2-LLM-Exhibits)
+
+### 5. Project 2 Implementation and Validation Plan
+[View Project 2 Implementation and Validation Plan](Project-2-Implementation-and-Validation-Plan)
