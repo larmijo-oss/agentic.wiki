@@ -25,3 +25,6 @@ Includes:
 
 ### 5. Project 2 Implementation and Validation Plan
 [View Project 2 Implementation and Validation Plan](Project-2-Implementation-and-Validation-Plan)
+
+### 6. HW3
+[View HW3](HW3)
