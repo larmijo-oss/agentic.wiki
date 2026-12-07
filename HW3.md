@@ -1,3 +1,7 @@
+# Grade: 96.88
+- I assume you have done the baseline check experiment. It's not included in the submitted HW.
+- Experiment 7 explanation does not mention failure of deanaphorization.
+
 # Experiment 1
 
 ## Question Sent 
