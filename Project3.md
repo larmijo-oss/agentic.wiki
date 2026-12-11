@@ -14,6 +14,8 @@ data: {"choices":[{"delta":{"content":" history."}}],"model":"google/gemini-2.5-
 
 ## How it illustrates Bare-LLM baseline, corpus is not known to model
 
+### It gives a very basic answer since it is not able to pull on the information from system since it has free app id. It does not give anything specific to my system. 
+
 # E2 — prompt against not-yet-ingested chunk (run before feeding llmVec and llmRAG)
 
 ## Question sent
@@ -48,6 +50,8 @@ data: {"choices":[{"delta":{"content":" context for a new prompt, or content-bas
 
 ## How it illustrates the ingestion boundary. The fact exists in llmVec.md, a document not yet ingested; no amount of model skill substitutes for a missing chunk.
 
+### This illustrates ingestion boundary because the answer needed lives in llmVec and that has not been read in yet. This is seen because in the answer it named tools that my system does not use. It also does not include any specifics and gives a generic answer. The system basically made an educated guess. 
+
 # E3 — the vector leg’s benefit
 
 ## Question sent 
@@ -66,6 +70,8 @@ data: {"choices":[{"delta":{"content":" specific implementation details would de
 
 ## How it illustrates semantic recall beyond exact match.
 
+### This shows semantic recall because even though the question and the correct answer had almost no matching keywords, it was still able to find the correct answer. The vector leg focuses on meaning so it was able to find the right answer without each word match. 
+
 # E4 — the keyword leg’s benefit
 
 ## Question Sent
@@ -78,6 +84,8 @@ data: {"choices":[{"delta":{"content":" specific implementation details would de
 
 ## How it illustrates exact-match retrieval. The probe’s phrasing and the chunk’s wording may drift, but the identifier is verbatim, and the keyword leg finds it.
 
+### This illustrate each-match retrieval because it was able to find answer based on exact word match. It was able to match it to the exact phrasing found in one of the turns. 
+
 # E5 — one hybrid probe
 
 ## Question Sent
@@ -86,19 +94,15 @@ data: {"choices":[{"delta":{"content":" specific implementation details would de
 
 ## Response 
 
-### curl -skSN "$HARNESSD/llmsearch" \
-    -H 'Content-Type: application/json' \
-    -d "{
-        \"appID\":\"$APPID\",
-        \"model\":\"$MODEL\",
-        \"stream\":true,
-        \"messages\":[
-            {
-                \"role\":\"user\",
-                \"content\":\"How do I register the turns table’s embedding column with sqlite-vector, and why don’t stored vectors need normalizing at query time?\"
-            }
-        ]
-    }" | tee E5-output.txt
+### data: {"choices":[{"delta":{"content":"To register the `turns` table's `embedding` column with `sqlite-vector`, you use the `vector_init()` function. This function is called once per database connection that will perform vector operations. The call specifies the table"}}],"model":"google/gemini-2.5-flash-lite"}
+
+data: {"choices":[{"delta":{"content":" name ('turns'), the column name ('embedding'), and options such as the vector type, dimension, distance metric, and normalization. Specifically, you would use a command like: `SELECT vector_init('turns','embedding', 'type=FLOAT32,dimension"}}],"model":"google/gemini-2.5-flash-lite"}
+
+data: {"choices":[{"delta":{"content":"=1024,distance=COSINE,normalized=1');`\n\nStored vectors do not need normalizing at query time because the `normalized=1` option in the `vector_init()` call informs `sqlite-vector` that"}}],"model":"google/gemini-2.5-flash-lite"}
+
+data: {"choices":[{"delta":{"content":" all vectors stored in the `embedding` column are already unit-length. Therefore, the extension does not need to perform normalization during similarity searches, which can save computation."}}],"model":"google/gemini-2.5-flash-lite"}
 
 ## How it illustrates the two legs cooperating. The paraphrase rides the vector leg; the verbatim vector_init string gives the keyword leg its conviction. (If the probe comes back thin, check the chunk’s summary: SELECT summary FROM turns WHERE prompt LIKE '%vector_init%';)
+
+### To get this question correct, the system had to use both the different methods of the vector leg and the keyword leg. When the question asks why stored vectors don't need normalizing, it uses the meaning in order to get the correct answer. When the question asks how to register the turn's tables embedding column it using the keyword leg to find the exact method needed. Then combines both to give most optimal answer. 
 
