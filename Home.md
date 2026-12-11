@@ -28,3 +28,6 @@ Includes:
 
 ### 6. HW3
 [View HW3](HW3)
+
+### 7. Project 3
+[View Project 3](Project3)
