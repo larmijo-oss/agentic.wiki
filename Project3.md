@@ -1,3 +1,7 @@
+# Grade: 80/100
+
+Ex3: explanation doesn't address that the experiment practically failed. The answer given is still very generic and doesn't pull anything from the corpus at all.
+
 # E1 Baseline check 
 
 ## Question sent 
